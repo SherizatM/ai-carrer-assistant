@@ -1,4 +1,4 @@
-# AI-карьерный ассистент
+<img width="1160" height="527" alt="image" src="https://github.com/user-attachments/assets/144c7e50-9185-48cd-a8d6-e0c65ef104a0" /># AI-карьерный ассистент
 
 Чат-ассистент для поиска работы в IT. Ищет вакансии в базе, сравнивает их с резюме, пишет сопроводительные письма, отвечает по заметкам с прошлых собеседований и ведёт трекер откликов.
 
@@ -38,7 +38,7 @@ web (HTML/JS) ──SSE──▶ FastAPI ──▶ LangGraph-агент ──�
 Нужны: [uv](https://docs.astral.sh/uv/), Docker, [Ollama](https://ollama.com/) и ключ Anthropic API.
 
 ```bash
-git clone https://github.com/<your-username>/ai-career-assistant.git
+git clone https://github.com/SherizatM/ai-career-assistant.git
 cd ai-career-assistant
 
 # 1. Переменные окружения
